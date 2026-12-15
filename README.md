@@ -13,7 +13,7 @@ This sample is based on https://github.com/kubernetes/ingress-nginx/blob/master/
 
 Log in to your Okteto Cloud account and click on the `Credentials` button on the left. Point your `KUBECONFIG` environment variable to the credentials file you just downloaded.
 
-More information is available at https://okteto.com/docs/cloud/credentials.html
+More information is available at https://www.okteto.com/docs/user-settings/setup/
 
 ### Step 2: Launch the Application
 
